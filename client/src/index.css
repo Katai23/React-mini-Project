@@ -1,0 +1,44 @@
+/* Reset & base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Remove default input / button styles */
+input,
+button {
+  font-family: inherit;
+  outline: none;
+  border: none;
+}
+
+/* Anchor default reset */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Image responsive */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Utility */
+#root {
+  min-height: 100vh;
+}
